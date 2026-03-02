@@ -1,0 +1,55 @@
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+*.atom
+
+# Node/Build
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+
+# Development
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# IDE
+*.iml
+.classpath
+.project
+.settings/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Documentation
+site/
+
+# Cache
+.cache/
